@@ -1,13 +1,13 @@
 {
   "username": "Nidhi0201",
-  "generated_at": "2026-12-27T13:09:54.062546+00:00",
+  "generated_at": "2026-12-28T16:31:10.545520+00:00",
   "range": {
     "start": "2025-12-28",
-    "end": "2026-12-27"
+    "end": "2026-12-28"
   },
   "stats": {
-    "total": 252,
-    "current_streak": 12,
+    "total": 253,
+    "current_streak": 13,
     "longest_streak": 104,
     "best_day": {
       "date": "2026-07-24",
@@ -26,7 +26,7 @@
       "2026-09": 38,
       "2026-10": 35,
       "2026-11": 29,
-      "2026-12": 25
+      "2026-12": 26
     },
     "top_threshold": 10
   },
@@ -2217,9 +2217,15 @@
     },
     {
       "date": "2026-12-27",
+      "count": 1,
+      "level": 1,
+      "weekday": 6
+    },
+    {
+      "date": "2026-12-28",
       "count": 0,
       "level": 0,
-      "weekday": 6
+      "weekday": 0
     }
   ]
 }
